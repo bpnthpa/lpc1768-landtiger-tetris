@@ -50,7 +50,7 @@ especially in the emulator. This project draws through its own LCD layer in `tet
 
 ## Running in the emulator
 
-1. Open `extrapoint1/sample.uvprojx` in Keil µVision.
+1. Open `sample.uvprojx` in Keil µVision.
 2. Keep the `SIMULATOR` define in the project settings. It divides the timer counts by
    `SPEEDUP` (40), so interrupts fire often enough for the game to feel real-time in the
    emulator, which runs slower than the real board.
